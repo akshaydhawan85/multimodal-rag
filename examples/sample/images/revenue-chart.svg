@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <title>Quarterly revenue</title>
+  <desc>Bar chart of revenue by month: January lowest, March highest.</desc>
+  <rect width="320" height="180" fill="#f6f8fa"/>
+  <rect x="40" y="90" width="50" height="70" fill="#0969da"/>
+  <rect x="130" y="70" width="50" height="90" fill="#0969da"/>
+  <rect x="220" y="30" width="50" height="130" fill="#0969da"/>
+  <text x="40" y="175" font-size="10">Jan</text><text x="130" y="175" font-size="10">Feb</text><text x="220" y="175" font-size="10">Mar</text>
+</svg>

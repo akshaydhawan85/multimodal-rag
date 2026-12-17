@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multimodal RAG</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Multimodal RAG</h1>
+    <span id="mode" class="pill">checking…</span>
+  </header>
+  <section id="ingest-bar" aria-label="Ingest a folder">
+    <input id="source" type="text" placeholder="Folder of documents, tables and images" aria-label="Folder path">
+    <button id="ingest-btn">Ingest</button>
+    <input id="token" type="password" placeholder="API token" aria-label="API token" hidden>
+  </section>
+  <p id="status" role="status"></p>
+  <div id="overview" hidden></div>
+  <form id="ask-form">
+    <input id="question" type="text" placeholder="Ask across text, tables and images" aria-label="Question" autocomplete="off" disabled>
+    <button id="ask-btn" disabled>Ask</button>
+  </form>
+  <fieldset id="filters" aria-label="Search in">
+    <label><input type="checkbox" value="text" checked> text</label>
+    <label><input type="checkbox" value="table" checked> tables</label>
+    <label><input type="checkbox" value="image" checked> images</label>
+  </fieldset>
+  <main id="log" aria-live="polite"></main>
+  <script src="/app.js"></script>
+</body>
+</html>

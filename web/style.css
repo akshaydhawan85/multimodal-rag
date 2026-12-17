@@ -1,0 +1,22 @@
+:root { --bg:#fafafa; --fg:#1b1f24; --muted:#59636e; --card:#fff; --line:#d0d7de; --accent:#0969da; --code:#f6f8fa; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --card:#161b22; --line:#30363d; --accent:#58a6ff; --code:#0d1117; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, sans-serif; max-width:960px; margin-inline:auto; }
+header { display:flex; align-items:center; gap:12px; padding:14px 16px; border-bottom:1px solid var(--line); }
+h1 { font-size:18px; margin:0; }
+.pill { font-size:12px; padding:2px 10px; border:1px solid var(--line); border-radius:999px; color:var(--muted); }
+#ingest-bar, #ask-form { display:flex; gap:8px; padding:12px 16px; }
+input[type=text], input[type=password] { flex:1; padding:9px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); font:inherit; min-width:0; }
+button { padding:9px 16px; border:0; border-radius:8px; background:var(--accent); color:#fff; font:inherit; cursor:pointer; }
+button:disabled { opacity:.5; cursor:not-allowed; }
+#status { margin:0 16px; min-height:1.4em; color:var(--muted); }
+#overview { margin:0 16px; color:var(--muted); font-size:13px; }
+#filters { border:0; display:flex; gap:16px; padding:0 16px; color:var(--muted); }
+main { padding:8px 16px 24px; }
+.msg { margin:14px 0; } .who { font-size:12px; color:var(--muted); } .text { white-space:pre-wrap; word-break:break-word; }
+.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:10px; margin-top:8px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:13px; }
+.card .meta { font:12px ui-monospace, monospace; color:var(--accent); margin-bottom:4px; word-break:break-all; }
+.card .tag { display:inline-block; font-size:11px; color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:0 6px; margin-right:6px; }
+.card .snip { white-space:pre-wrap; word-break:break-word; color:var(--fg); }
+.card img { width:100%; max-height:160px; object-fit:contain; background:var(--code); border-radius:6px; margin-bottom:6px; }
