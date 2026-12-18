@@ -1,5 +1,7 @@
 # Multimodal RAG
 
+[![ci](https://github.com/akshaydhawan85/multimodal-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/akshaydhawan85/multimodal-rag/actions/workflows/ci.yml)
+
 **Search and question a folder that mixes documents, tables and images, and get answers that cite where each fact came from.**
 
 ```text
